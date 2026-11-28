@@ -1,0 +1,42 @@
+ لون خلفية الصفحة بالكامل */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5; /* خلفية عامة رمادية فاتحة وناعمة */
+}
+
+/* 2. لون مربع "إضافة بيانات طالب" (المربع الأيمن) */
+.col-md-5 .card {
+    background-color: #fff9c4; /* لون أصفر فاتح وهادئ للمدخلات */
+    border: 2px solid #fbc02d;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* 3. لون مربع "قائمة الطلاب المسجلين" (أول مربع في اليسار) */
+.col-md-7 .card:first-of-type {
+    background-color: #e8f5e9; /* لون أخضر فاتح ومريح لقائمة الطلاب */
+    border: 2px solid #81c784;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* 4. لون مربع "التقرير النهائي / لجنة الرأفة" (ثاني مربع في اليسار) */
+.col-md-7 .card:last-of-type {
+    background-color: #e3f2fd; /* لون أزرق سماوي فاتح ومميز للتقرير */
+    border: 2px solid #64b5f6;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* تخصيص الأزرار لتكون بارزة وجميلة */
+#addBtn {
+    background-color: #8e44ad; /* زر الإضافة بنفسجي */
+    border: none;
+    font-weight: bold;
+}
+
+#mercyBtn {
+    background-color: #27ae60; /* زر لجنة الرأفة أخضر غامق */
+    border: none;
+    font-weight: bold;
+}
